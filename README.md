@@ -1,54 +1,64 @@
-# 🎮 Mini Pokédex ⚡
+# Mini Pokédex
 
-![Pokéball](./public/pokemon-ball-png-1.png)
-
-> Una pequeña Pokédex hecha con **React + Vite + TailwindCSS**.  
-> Incluye buscador, filtrado por tipo y sistema de favoritos.  
-> 🧪 Testeada con **Jest + Testing Library**.
+Una Pokédex interactiva desarrollada con **React + Vite**, **Tailwind CSS** y **Testing con Jest + React Testing Library**.  
+Muestra una lista de Pokémon obtenidos desde la **PokeAPI**, permite buscarlos, filtrarlos por tipo y marcarlos como favoritos ⭐.
 
 ---
 
-## ✨ Vista previa
+## Características principales
 
-| 💻 Versión escritorio | 📱 Versión móvil |
-|------------------------|------------------|
-| *(añade aquí una captura o gif)* | *(añade aquí una captura o gif)* |
-
----
-
-## 🧠 Características principales
-
-✅ Listado de Pokémon con imágenes y tipos  
-✅ Buscador en tiempo real  
-✅ Filtro por tipo (Agua, Fuego, Planta, etc.)  
-✅ Sistema de favoritos ⭐ (guardados en contexto)  
-✅ Pantalla de detalle con información individual  
-✅ Diseño responsive y minimalista hecho en **TailwindCSS**  
-✅ Tests unitarios con Jest y React Testing Library  
+- **Búsqueda** por nombre.
+- **Filtrado** por tipo (agua, fuego, planta...).
+- **Favoritos** persistentes con Context API.
+- **Tailwind CSS** para el diseño responsive.
+- **Testing** con Jest y React Testing Library.
+- **Consumo de API** mediante `fetch` desde `pokemonService.js`.
 
 ---
 
-## ⚙️ Tecnologías utilizadas
+## Tecnologías usadas
 
-| Categoría | Stack |
-|------------|-------|
-| 🧱 Frontend | React 19 + Vite |
-| 🎨 Estilos | TailwindCSS |
-| 🧭 Routing | React Router DOM |
-| 🧪 Testing | Jest + React Testing Library |
-| 🌐 API | PokeAPI |
+- **React + Vite**
+- **TailwindCSS**
+- **React Router DOM**
+- **Jest + React Testing Library**
+- **PokeAPI**
 
 ---
 
-## 🚀 Instalación y ejecución local
+## Vistas del proyecto
+
+### 💻 Versión de escritorio
+![Pokédex Escritorio](./src/assets/Imagen8.png)
+
+###  Versión móvil
+![Pokédex Móvil](./src/assets/Imagen10.png)
+
+---
+
+## Instalación y uso
 
 ```bash
-# Clona el repositorio
-git clone nombre-del-repo
+# Clonar el repositorio
+git clone https://github.com/AngelaBello-creator/mini-pokedex.git
+
+# Entrar en el proyecto
 cd mini-pokedex
 
-# Instala dependencias
+# Instalar dependencias
 npm install
 
-# Ejecuta en modo desarrollo
+# Ejecutar el servidor de desarrollo
 npm run dev
+
+# Ejecutar los tests
+npm run test
+
+---
+
+## 🏆 Proyecto de Hackathon
+
+Desarrollado por **Ángela Bello** 
+de el bootcamp **FemCoders by Factoría F5** 💜  
+
+---
