@@ -1,22 +1,22 @@
 # Mini Pokédex
 
-Una Pokédex interactiva desarrollada con **React + Vite**, **Tailwind CSS** y **Testing con Jest + React Testing Library**.  
-Muestra una lista de Pokémon obtenidos desde la **PokeAPI**, permite buscarlos, filtrarlos por tipo y marcarlos como favoritos ⭐.
+Una Pokédex interactiva desenvolupada amb **React + Vite**, **Tailwind CSS** i **testing amb Jest + React Testing Library**.  
+Mostra una llista de Pokémon obtinguts des de la **PokeAPI**, permet cercar-los, filtrar-los per tipus i marcar-los com a favorits ⭐.
 
 ---
 
-## Características principales
+## Característiques principals
 
-- **Búsqueda** por nombre.
-- **Filtrado** por tipo (agua, fuego, planta...).
-- **Favoritos** persistentes con Context API.
-- **Tailwind CSS** para el diseño responsive.
-- **Testing** con Jest y React Testing Library.
-- **Consumo de API** mediante `fetch` desde `pokemonService.js`.
+- **Cerca** per nom de Pokémon.
+- **Filtre** per tipus (aigua, foc, planta...).
+- **Favorits** persistents amb Context API i desats automàticament a *localStorage*.
+- **Disseny responsive** amb Tailwind CSS.
+- **Tests automàtics** amb Jest i React Testing Library.
+- **Consum de dades** des de `pokemonService.js` amb `fetch`.
 
 ---
 
-## Tecnologías usadas
+## Tecnologies utilitzades
 
 - **React + Vite**
 - **TailwindCSS**
@@ -26,39 +26,31 @@ Muestra una lista de Pokémon obtenidos desde la **PokeAPI**, permite buscarlos,
 
 ---
 
-## Vistas del proyecto
+##  Vistes del projecte
 
-### 💻 Versión de escritorio
-![Pokédex Escritorio](./src/assets/Imagen8.png)
+### Versió d’escriptori
+![Pokédex Escriptori](./src/assets/Imagen8.png)
 
-###  Versión móvil
-![Pokédex Móvil](./src/assets/Imagen10.png)
+### Versió mòbil
+![Pokédex Mòbil](./src/assets/Imagen10.png)
 
 ---
 
-## Instalación y uso
+## Instal·lació i ús
 
 ```bash
-# Clonar el repositorio
+# Clonar el repositori
 git clone https://github.com/AngelaBello-creator/mini-pokedex.git
 
-# Entrar en el proyecto
+# Entrar al projecte
 cd mini-pokedex
 
-# Instalar dependencias
+# Instal·lar dependències
 npm install
 
-# Ejecutar el servidor de desarrollo
+# Executar el servidor de desenvolupament
 npm run dev
 
-# Ejecutar los tests
+# Executar els tests
 npm run test
 
----
-
-## 🏆 Proyecto de Hackathon
-
-Desarrollado por **Ángela Bello** 
-de el bootcamp **FemCoders by Factoría F5** 💜  
-
----
